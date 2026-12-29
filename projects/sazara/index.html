@@ -1,0 +1,1084 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><style>@font-face{font-family:Inter-a8dd60fd88b99a8e;src:url("/_astro/fonts/2c9d12371b68cdda.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:Inter-a8dd60fd88b99a8e;src:url("/_astro/fonts/76b8c22fcb131d74.woff2") format("woff2");font-display:swap;font-weight:500;font-style:normal;}@font-face{font-family:Inter-a8dd60fd88b99a8e;src:url("/_astro/fonts/51a52807d1e36f0f.woff2") format("woff2");font-display:swap;font-weight:600;font-style:normal;}@font-face{font-family:Inter-a8dd60fd88b99a8e;src:url("/_astro/fonts/97a3edeb48818a96.woff2") format("woff2");font-display:swap;font-weight:700;font-style:normal;}@font-face{font-family:Inter-a8dd60fd88b99a8e;src:url("/_astro/fonts/0905732c055c6e7b.woff2") format("woff2");font-display:swap;font-weight:800;font-style:normal;}@font-face{font-family:"Inter-a8dd60fd88b99a8e fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}@font-face{font-family:"Inter-a8dd60fd88b99a8e fallback: Arial";src:local("Arial");font-display:swap;font-weight:500;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}@font-face{font-family:"Inter-a8dd60fd88b99a8e fallback: Arial";src:local("Arial");font-display:swap;font-weight:600;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}@font-face{font-family:"Inter-a8dd60fd88b99a8e fallback: Arial";src:local("Arial");font-display:swap;font-weight:700;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}@font-face{font-family:"Inter-a8dd60fd88b99a8e fallback: Arial";src:local("Arial");font-display:swap;font-weight:800;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}:root{--font-inter:Inter-a8dd60fd88b99a8e,"Inter-a8dd60fd88b99a8e fallback: Arial",sans-serif;}</style><link rel="preload" href="/_astro/fonts/2c9d12371b68cdda.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/fonts/76b8c22fcb131d74.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/fonts/51a52807d1e36f0f.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/fonts/97a3edeb48818a96.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/fonts/0905732c055c6e7b.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:InterVariable-ef71d9f53625d89b;src:url("/_astro/fonts/177e94c7d2305c74.woff2") format("woff2");font-display:swap;font-weight:variable;font-style:normal;}@font-face{font-family:"InterVariable-ef71d9f53625d89b fallback: Arial";src:local("Arial");font-display:swap;font-weight:variable;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}:root{--font-inter-variable:InterVariable-ef71d9f53625d89b,"InterVariable-ef71d9f53625d89b fallback: Arial",sans-serif;}</style><link rel="preload" href="/_astro/fonts/177e94c7d2305c74.woff2" as="font" type="font/woff2" crossorigin><title>Sazara — Performance &amp; Forward-Deployed Engineering | Jeff Njoroge</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="Astro v5.16.7"><meta name="description" content="How I made three production SaaS products faster, and what I shipped while forward-deployed at a hospital in Nairobi."><meta name="keywords"><meta name="generator" content="Astro v5.16.7"><meta name="robots" content="index, follow"><!-- OpenGraph Meta --><meta property="og:type" content="website"><meta property="og:site_name" content="Jeff Njoroge — Full Stack Software Engineer"><meta property="og:title" content="Sazara — Performance &#38; Forward-Deployed Engineering | Jeff Njoroge"><meta property="og:description" content="How I made three production SaaS products faster, and what I shipped while forward-deployed at a hospital in Nairobi."><meta property="og:image" content="https://jeff283.github.io/_astro/avatar.CAmDRs_Z_kylnx.jpg"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><!-- Twitter Meta --><meta property="twitter:card" content="summary_large_image"><meta property="twitter:creator" content="@jeff283"><meta property="twitter:site" content="@jeff283"><meta property="twitter:title" content="Sazara — Performance &#38; Forward-Deployed Engineering | Jeff Njoroge"><meta property="twitter:description" content="How I made three production SaaS products faster, and what I shipped while forward-deployed at a hospital in Nairobi."><meta property="twitter:image" content="https://jeff283.github.io/_astro/avatar.CAmDRs_Z_kylnx.jpg"><script>
+    // Prevent FOUC by applying theme before page renders
+    (function() {
+      const theme = localStorage.getItem('theme') || 
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      if (theme === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script><link rel="stylesheet" href="/_astro/index.Bmke5on-.css"></head><body class="bg-background text-foreground pb-12"> <header class="max-w-[40rem] mx-auto px-4 w-full max-w-full flex justify-center items-center"> <div class="w-max fixed top-0 mt-5 bg-muted-foreground/40 backdrop-blur-3xl border border-border rounded-full p-1"><nav class="flex items-center"><ul class="flex items-center gap-1"><li><a href="/" class="font-medium transition-colors block px-5 py-2 hover:text-headings">Home</a></li><li><a href="/projects" class="font-medium transition-colors block px-5 py-2 hover:text-headings text-headings bg-muted-foreground/40 rounded-full">Projects</a></li></ul></nav></div> </header> <main class="pt-24">  <section class="max-w-[40rem] mx-auto px-4">  <article class="flex flex-col gap-6"> <div class="flex flex-col gap-2"> <a href="/projects" class="transition-all text-muted-foreground hover:text-foreground pb-4 text-sm w-max">
+Back to projects
+</a> <div class="flex flex-col gap-1.5"> <div class="relative rounded-full shrink-0 overflow-hidden w-12 h-12"> <img src="/_astro/avatar.CAmDRs_Z_xenGW.avif" loading="eager" alt="Jeff G. Njoroge" decoding="async" fetchpriority="auto" width="52" height="52" class="object-cover"> </div> <span class="text-foreground">Jeff G. Njoroge</span> </div> <h1 class="text-3xl font-semibold text-headings">Sazara — Performance &amp; Forward-Deployed Engineering</h1> <span class="text-muted-foreground">Year: 2026</span> <div class="flex flex-wrap gap-2 mt-2"> <span class="px-2 py-1 bg-muted rounded text-sm">Python</span><span class="px-2 py-1 bg-muted rounded text-sm">Django</span><span class="px-2 py-1 bg-muted rounded text-sm">DRF</span><span class="px-2 py-1 bg-muted rounded text-sm">PostgreSQL</span><span class="px-2 py-1 bg-muted rounded text-sm">Celery</span><span class="px-2 py-1 bg-muted rounded text-sm">Redis</span><span class="px-2 py-1 bg-muted rounded text-sm">Channels / SSE</span><span class="px-2 py-1 bg-muted rounded text-sm">Temporal</span><span class="px-2 py-1 bg-muted rounded text-sm">TypeScript</span><span class="px-2 py-1 bg-muted rounded text-sm">React</span><span class="px-2 py-1 bg-muted rounded text-sm">Vite</span><span class="px-2 py-1 bg-muted rounded text-sm">XState</span><span class="px-2 py-1 bg-muted rounded text-sm">React Native / Expo</span><span class="px-2 py-1 bg-muted rounded text-sm">Docker</span><span class="px-2 py-1 bg-muted rounded text-sm">Kubernetes</span><span class="px-2 py-1 bg-muted rounded text-sm">Flux</span><span class="px-2 py-1 bg-muted rounded text-sm">Sentry</span><span class="px-2 py-1 bg-muted rounded text-sm">GitHub Actions</span> </div> <a href="https://sazara.co.ke" target="_blank" rel="noopener noreferrer" class="text-headings font-medium hover:underline">
+View Project →
+</a>  </div>  <div class="prose dark:prose-invert"> <p>I’m a full-stack developer at <a href="https://sazara.co.ke">Sazara</a>, a Kenyan software company. I work on three production SaaS products:</p>
+<ul>
+<li>a multi-department, multi-tenant hospital platform;</li>
+<li>a real-time fleet and logistics platform with a driver mobile app;</li>
+<li>a multi-location retail and point-of-sale system.</li>
+</ul>
+<p>I’m also the dedicated technical owner for a key client, a private hospital in Nairobi. I spent a month forward-deployed on-site there during its go-live.</p>
+<p>My work runs from the database to the browser to the cluster. Performance is what I care about most. Every speed-up below was measured before and after, and shipped as a small change with both numbers written down.</p>
+<h2 id="at-a-glance">At a glance</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><strong>Fastest single gain</strong></td><td>A page went from 12.0 s and 4,806 queries to 78 ms and 7 queries: <strong>154x faster</strong></td></tr><tr><td><strong>Busiest clinical queue</strong></td><td>15–51 s per refresh → ~0.5 s in production: <strong>30–100x faster</strong></td></tr><tr><td><strong>Patient search</strong></td><td>Worst case 440 ms → 32 ms: <strong>14x faster</strong>, on a production-sized dataset</td></tr><tr><td><strong>Front end</strong></td><td><strong>46% less</strong> JavaScript for returning users after each deploy; builds <strong>11x faster</strong></td></tr><tr><td><strong>Start-up</strong></td><td>Backend pods ready <strong>4–7x faster</strong>, with a container image <strong>47% smaller</strong></td></tr><tr><td><strong>CI</strong></td><td>Test suites <strong>5.5–6x faster</strong>; database set-up <strong>24x faster</strong></td></tr><tr><td><strong>Forward-deployed</strong></td><td>One month on-site during a hospital go-live. Staff requests usually shipped within days, often the same day</td></tr></tbody></table>
+<hr>
+<h2 id="1-performance-engineering">1. Performance engineering</h2>
+<h3 id="how-i-approach-it">How I approach it</h3>
+<ol>
+<li><strong>Measure the real journey.</strong> Production tracing, slow-query metrics, a query-count budget per request, and front-end timings for searches and page loads.</li>
+<li><strong>Find the worst offender.</strong> Go by production traces and access logs, not by guesses.</li>
+<li><strong>Fix the cause, not the symptom.</strong> That means query plans, N+1 patterns, pagination strategy, worker models, bundle structure and image layout.</li>
+<li><strong>Prove it.</strong> Record before and after on production-sized data. Where it applies, add a regression test that fails if the query count starts growing with the page again.</li>
+<li><strong>Ship it small.</strong> One change, one measurement, one write-up.</li>
+</ol>
+<h3 id="11-database-from-seconds-to-milliseconds">1.1 Database: from seconds to milliseconds</h3>
+<p>Measured in production and on production-sized datasets.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Busiest clinical queue, per refresh (production)</td><td>15–51 s</td><td>~0.5 s</td><td><strong>30–100x faster</strong></td></tr><tr><td>Same queue on a production-sized copy</td><td>14,971 ms</td><td>514 ms</td><td><strong>29x faster</strong></td></tr><tr><td>History list (deep page)</td><td>12.0 s, 4,806 queries</td><td>78 ms, 7 queries</td><td><strong>154x faster</strong>, 687x fewer queries</td></tr><tr><td>Payments list</td><td>393 ms, 104 queries</td><td>47 ms, 11 queries</td><td><strong>8.4x faster</strong>, 9.5x fewer queries</td></tr><tr><td>Receipts list (first / deep page)</td><td>577 / 613 ms</td><td>67 / 79 ms</td><td><strong>~8x faster</strong></td></tr><tr><td>Imaging acquisitions list</td><td>370 / 410 ms, 22 queries</td><td>42 / 65 ms, 3 queries</td><td><strong>6–9x faster</strong>, 7x fewer queries</td></tr><tr><td>Imaging reports list</td><td>300 ms</td><td>44 ms</td><td><strong>6.8x faster</strong></td></tr><tr><td>Lab results and samples lists</td><td>177 / 213 ms</td><td>30 / 74 ms</td><td><strong>3–6x faster</strong></td></tr><tr><td>Outpatient visits list (first / deep page)</td><td>111 / 410 ms</td><td>34 / 51 ms</td><td><strong>3.3–8x faster</strong></td></tr><tr><td>Outpatient visits list, queries (small / large page)</td><td>21 / 350</td><td>8 / 9</td><td><strong>up to 39x fewer queries</strong></td></tr><tr><td>Lab work-list (pages 1, 2, 40)</td><td>306, 312, 499 ms</td><td>53, 52, 54 ms</td><td><strong>6–9x faster</strong>, flat at any depth</td></tr><tr><td>Lab department workspace</td><td>1,184 ms</td><td>309 ms</td><td><strong>3.8x faster</strong></td></tr><tr><td>Lab workspace list (p50 2.08 s)</td><td>six heavy aggregate queries</td><td>one query</td><td><strong>6 queries → 1</strong></td></tr><tr><td>Order submission</td><td>263 queries, growing with every order</td><td>113, constant</td><td><strong>2.3x fewer</strong>, no longer grows</td></tr><tr><td>Bill printing</td><td>97 queries</td><td>47 queries</td><td><strong>2.1x fewer queries</strong></td></tr><tr><td>Insurance cover lookups</td><td>131–158 queries</td><td>18, constant for any number of visits</td><td><strong>7–9x fewer</strong>, no longer grows</td></tr><tr><td>Prescriptions list</td><td>up to 542 queries in production</td><td>constant</td><td><strong>Linear → constant cost</strong></td></tr><tr><td>Six more list endpoints (3 rows vs 30 rows)</td><td>grew from 11–23 to 25–48 queries</td><td>constant</td><td><strong>Linear → constant cost</strong></td></tr><tr><td>Per-row subqueries on open orders</td><td>8 per row</td><td>4 per row</td><td><strong>2x fewer</strong></td></tr><tr><td>Tax-invoice list (25 rows / 100 rows)</td><td>2.4–5 s / 10.9 s</td><td>80–230 ms / 257 ms</td><td><strong>10x+ / 42x faster</strong></td></tr></tbody></table>
+<p><strong>What I fixed:</strong></p>
+<ul>
+<li><strong>A query that compiled itself.</strong> PostgreSQL’s JIT compiler was spending most of the busiest queue query’s time compiling it rather than running it. I fixed the plan, and that one change took the queue from tens of seconds to half a second.</li>
+<li><strong>N+1 patterns.</strong> I hunted them down across more than a dozen of the busiest screens. I scanned every list endpoint at 3 rows and at 30, and fixed each one whose query count grew with the page. Tests now enforce flat query counts, so they can’t come back.</li>
+<li><strong>Pagination.</strong> Deep lists now page by key instead of by offset, so page 40 is as fast as page 1.</li>
+<li><strong>Aggregates.</strong> I collapsed repeated aggregate queries into a single query that returns the page, the total and every tab count together.</li>
+<li><strong>Concurrency.</strong> I moved the app server to a threaded worker model (<strong>4x the request concurrency</strong>), because requests had been queueing for a worker: the server took ~90 ms, but the browser saw ~930 ms.</li>
+<li><strong>Slow-query sweep.</strong> I used production tracing to drive a sweep that closed every open N+1 issue it found, and added query-count and query-cost metrics so regressions show up.</li>
+</ul>
+<h3 id="12-search-fast-enough-to-feel-instant">1.2 Search: fast enough to feel instant</h3>
+<p>Measured on production-sized datasets, from Nairobi.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Worst-case patient search</td><td>440 ms</td><td>32 ms</td><td><strong>14x faster</strong></td></tr><tr><td>Worst-case search on the patient register</td><td>435 ms</td><td>42 ms</td><td><strong>10.4x faster</strong></td></tr><tr><td>Median patient search</td><td>38 ms</td><td>22 ms</td><td><strong>42% faster</strong></td></tr><tr><td>Median register search</td><td>58 ms</td><td>36 ms</td><td><strong>38% faster</strong></td></tr><tr><td>Median catalogue search</td><td>157 ms</td><td>76 ms</td><td><strong>2.1x faster</strong></td></tr><tr><td>Best-case catalogue search</td><td>126 ms</td><td>43 ms</td><td><strong>2.9x faster</strong></td></tr><tr><td>Phone-number search (database)</td><td>3.5 ms</td><td>1.5 ms</td><td><strong>2.3x faster</strong></td></tr><tr><td>Wait before a search fires</td><td>250–400 ms</td><td>120 ms</td><td><strong>2–3.3x shorter</strong></td></tr><tr><td>Requests per typed name (“m”, “ma”, “mar”, “mary”)</td><td>4</td><td>1</td><td><strong>4x fewer requests</strong></td></tr><tr><td>Cross-origin preflight per keystroke from Nairobi</td><td>150–200 ms</td><td>0 ms</td><td><strong>100% removed</strong></td></tr><tr><td>Patient already on the page</td><td>network round trip</td><td>under 20 ms, ~115 ms after the key</td><td><strong>Instant</strong></td></tr><tr><td>Stock picker, per search</td><td>~509 ms (250 ms wait + 259 ms request)</td><td>in-browser over an 81 KB catalogue, no network</td><td><strong>~500 ms saved per search</strong></td></tr><tr><td>Ward and direct-issue pickers</td><td>downloaded the whole catalogue</td><td>ranked search, ~0.17 s</td><td><strong>No bulk download</strong></td></tr></tbody></table>
+<p>I rebuilt search as a numbered series of small, measured changes:</p>
+<ol>
+<li><strong>Measure.</strong> Every search is timed in production, from the last keystroke to the rows on screen.</li>
+<li><strong>Leaner queries.</strong> Smaller payloads, and each search word sent only to the columns it can match, with supporting indexes.</li>
+<li><strong>Relevance.</strong> Results ranked by product name, then generic name, with typo tolerance.</li>
+<li><strong>Fewer requests.</strong> A shorter debounce, cancelled stale requests, and one shared search hook across every picker.</li>
+<li><strong>Local first.</strong> Results the page already holds appear instantly, before the network answers.</li>
+<li><strong>Same origin.</strong> The API is served from the app’s own origin, so the browser stops making a preflight request on every call.</li>
+<li><strong>In the browser.</strong> Small catalogues are searched entirely client-side, cached and revalidated.</li>
+</ol>
+<h3 id="13-front-end-smaller-faster-steady-across-deploys">1.3 Front end: smaller, faster, steady across deploys</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>JavaScript a returning user downloads after a deploy</td><td>361 KB</td><td>196 KB</td><td><strong>46% smaller</strong></td></tr><tr><td>Start-up JavaScript (gzipped)</td><td>419 KB</td><td>361 KB</td><td><strong>14% smaller</strong></td></tr><tr><td>Start-up JavaScript (raw)</td><td>1,605 KB</td><td>1,426 KB</td><td><strong>11% smaller</strong></td></tr><tr><td>Served entry bundle</td><td>495 KB</td><td>419 KB</td><td><strong>15% smaller</strong></td></tr><tr><td>Session-replay code on the first screen</td><td>242 KB</td><td>0 KB, loaded after the page</td><td><strong>100% deferred</strong></td></tr><tr><td>Production build in CI (Vite 8 / Rolldown)</td><td>24.3 s</td><td>2.2 s</td><td><strong>11x faster</strong></td></tr><tr><td>Production build, local</td><td>65 s</td><td>8 s</td><td><strong>8x faster</strong></td></tr><tr><td>CI build step</td><td>36 s</td><td>15 s</td><td><strong>2.4x faster</strong></td></tr><tr><td>Files requested for the first screen</td><td>84</td><td>23</td><td><strong>3.7x fewer requests</strong></td></tr><tr><td>Open tabs during a deploy</td><td>broke on missing chunks</td><td>keep working</td><td><strong>0 broken tabs</strong></td></tr></tbody></table>
+<p><strong>How:</strong></p>
+<ul>
+<li>I split third-party code into vendor and monitoring chunks with stable names, so a deploy doesn’t invalidate code that hasn’t changed and returning users keep their cache.</li>
+<li>I loaded session replay and feedback widgets after the page instead of in the entry bundle.</li>
+<li>I pre-compressed assets at maximum gzip level at build time instead of compressing on the fly. That also takes compression work off a CPU-capped pod.</li>
+<li>I upgraded to Vite 8 (Rolldown) and grouped first-screen chunks to keep the request count low.</li>
+<li>Each frontend image carries the previous releases’ chunks, so a tab opened before a deploy keeps working after it.</li>
+<li>Pages open and switch tabs without layout shift, thanks to prefetching and fixed layouts.</li>
+</ul>
+<h3 id="14-start-up-deploys-and-infrastructure">1.4 Start-up, deploys and infrastructure</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Backend pod created → Ready (production)</td><td>32–56 s</td><td>8 s median, 11 s p90</td><td><strong>4–7x faster</strong></td></tr><tr><td>Backend cold import</td><td>3.8 s</td><td>1.3 s</td><td><strong>2.9x faster</strong></td></tr><tr><td>App server ready to serve</td><td>6.5 s</td><td>1.7 s</td><td><strong>3.8x faster</strong></td></tr><tr><td>Container image</td><td>1.32 GB</td><td>697 MB</td><td><strong>47% smaller</strong></td></tr><tr><td>Framework boots per migration job</td><td>4</td><td>1</td><td><strong>4x fewer</strong></td></tr><tr><td>Dev container restart</td><td>41 s</td><td>25 s</td><td><strong>39% faster</strong></td></tr><tr><td>API latency from Nairobi</td><td>extra preflight on every call</td><td>removed</td><td><strong>150–200 ms saved per call</strong></td></tr><tr><td>Staff-visible errors per frontend deploy</td><td>~30 s of broken pages</td><td>none</td><td><strong>100% eliminated</strong></td></tr><tr><td>Requests during rollouts</td><td>”unable to connect” across 5 rollouts in 17 min</td><td>150 / 150 succeeded</td><td><strong>Zero downtime</strong></td></tr><tr><td>Pods killed while still starting on busy nodes</td><td>regular 502s</td><td>proper start-up checks</td><td><strong>0 mid-start kills</strong></td></tr><tr><td>Migration wait</td><td>could hang indefinitely</td><td>releases 11 s after migrations land</td><td><strong>No stuck rollouts</strong></td></tr><tr><td>Deploying a merged change</td><td>a manual step</td><td>automatic on every merge (GitOps)</td><td><strong>Zero manual steps</strong></td></tr><tr><td>Container security scan</td><td>3 HIGH findings</td><td>0</td><td><strong>100% cleared</strong></td></tr></tbody></table>
+<p><strong>How:</strong></p>
+<ul>
+<li>I baked static files and Python bytecode into the image, and preloaded the app server so workers fork from a warm process.</li>
+<li>I made rollouts aware of the database and of migrations, so no instance takes traffic before it’s ready.</li>
+<li>A browser stays on one release while a rollout is in progress, so it never mixes old and new code.</li>
+<li>I removed cross-origin overhead from every API call.</li>
+<li>I made failed and slow requests visible in logs, without the noise.</li>
+</ul>
+<h3 id="15-real-time">1.5 Real-time</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Cashier desks</td><td>polled every 15–30 s from every open tab</td><td>live stream, with a 5-minute safety poll</td><td><strong>10–20x fewer polls</strong>, updates instantly</td></tr><tr><td>Department queues</td><td>manual refresh</td><td>live push, a new row appears ~4 s after it’s created</td><td><strong>Live</strong></td></tr><tr><td>Real-time server under connection churn</td><td>0 / 8 health checks passed (deadlock)</td><td>8 / 8 passed</td><td><strong>Deadlock eliminated</strong></td></tr><tr><td>Sign-out with a hung server</td><td>still signed in after 30 s</td><td>signed out in under 1 s</td><td><strong>30x+ faster</strong></td></tr></tbody></table>
+<p>I built live queues and boards on WebSockets (Django Channels) and Server-Sent Events, running behind an ASGI server, with polling as a graceful fallback. I found and fixed a deadlock in the async middleware chain that froze the real-time server under connection churn. I also added sound alerts and live push for lab requests, so staff don’t watch the screen waiting for work.</p>
+<h3 id="16-ci-and-developer-speed">1.6 CI and developer speed</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Backend test run</td><td>~244 s</td><td>~44 s (~30 s on 8 vCPU)</td><td><strong>5.5x faster</strong> (8x on 8 vCPU)</td></tr><tr><td>Database migration step in CI</td><td>194 s</td><td>8 s</td><td><strong>24x faster</strong></td></tr><tr><td>Backend tests collected</td><td>1,074</td><td>5,429, in 83 s</td><td><strong>5x more tests covered</strong></td></tr><tr><td>CI test job (runner sizing)</td><td>~131 s</td><td>~95 s</td><td><strong>27% faster</strong>, 13% cheaper</td></tr><tr><td>Sharded backend test step</td><td>181 s</td><td>79 s</td><td><strong>2.3x faster</strong></td></tr><tr><td>Sharded backend test job</td><td>228 s</td><td>126 s</td><td><strong>45% faster</strong></td></tr><tr><td>Role seeding in tests</td><td>10.5 s</td><td>5.5 s</td><td><strong>48% faster</strong></td></tr><tr><td>Slowest single test class</td><td>240 s</td><td>24 s</td><td><strong>10x faster</strong></td></tr><tr><td>Frontend test run</td><td>249 s</td><td>~41 s</td><td><strong>6x faster</strong></td></tr><tr><td>Frontend test job</td><td>274 s</td><td>52 s</td><td><strong>5.3x faster</strong></td></tr><tr><td>Frontend test step, 3 shards</td><td>127 s</td><td>45–63 s</td><td><strong>2–2.8x faster</strong></td></tr><tr><td>CI log per frontend shard</td><td>~3,000 lines</td><td>~380 lines</td><td><strong>8x shorter</strong>, failures only</td></tr><tr><td>Security scan job</td><td>1 m 53 s, and once hung for 2.5+ h</td><td>38 s, with a 15-minute cap</td><td><strong>3x faster</strong>, can’t hang</td></tr><tr><td>Checkout step</td><td>59 s – 3 m 13 s</td><td>shallow clone</td><td><strong>Seconds</strong></td></tr><tr><td>Docs-only merge</td><td>built 4 images</td><td>builds none</td><td><strong>4 → 0 images</strong></td></tr><tr><td>Local dev stack start</td><td>189 s</td><td>84 s</td><td><strong>2.2x faster</strong></td></tr><tr><td>Fresh local database</td><td>~23 min of migrations (10+ min on some machines)</td><td>46–57 s snapshot restore</td><td><strong>24–30x faster</strong></td></tr><tr><td>Second <code>up</code> of the dev stack</td><td>full start</td><td>1.8 s</td><td><strong>Near-instant</strong></td></tr><tr><td>Dev worker processes on a 16-core laptop</td><td>16</td><td>3, with the stack capped at ~10 CPUs / 10.5 GB</td><td><strong>5x fewer processes</strong></td></tr></tbody></table>
+<p><strong>How:</strong></p>
+<ul>
+<li>Tests run against a cloned, pre-migrated template database instead of replaying every migration.</li>
+<li>CI restores a migrated database snapshot keyed to the main branch.</li>
+<li>pytest and Vitest are sharded across runners, using recorded durations to balance the shards.</li>
+<li>I sized the runners deliberately and moved DOM-free tests to a lighter environment.</li>
+<li>Each workflow runs only for the paths it checks, on a shallow checkout, with concurrency rules so runs on main never race.</li>
+<li>The local stack starts from the same snapshot CI uses.</li>
+</ul>
+<hr>
+<h2 id="2-forward-deployed-at-a-hospital">2. Forward-deployed at a hospital</h2>
+<h3 id="the-engagement">The engagement</h3>
+<p>For about a month, from late September to late October 2026, I was on-site at a large private hospital in Nairobi while it moved onto our platform and went live. I was the technical point of contact:</p>
+<ul>
+<li>I sat with cashiers, pharmacists, lab technicians, radiographers, nurses, doctors, claims staff and management;</li>
+<li>I ran structured walk-throughs with each team;</li>
+<li>I turned what I saw into shipped changes, usually within days and often the same day.</li>
+</ul>
+<p><strong>How I worked:</strong></p>
+<ul>
+<li><strong>Watch the real task.</strong> I timed it, counted the clicks, and noted every switch between mouse and keyboard.</li>
+<li><strong>Write it down.</strong> Each change started with a short plan and a UX critique score, so before and after could be compared.</li>
+<li><strong>Reconcile against the paper.</strong> I checked our bills, medical reports and referral letters against the hospital’s own paper forms until they matched line for line. This caught and fixed a rebate miscalculation before it reached a patient.</li>
+<li><strong>Rehearse go-live.</strong> I rehearsed the go-live on a full-scale copy of the data. I cleaned the catalogue and converted almost all stocked items to batch tracking before launch, so stock could be counted, adjusted and dispensed correctly from day one.</li>
+<li><strong>Stay for production.</strong> I ran go-live QA, traced production errors from logs to a fix the same day, and worked through the hospital’s production findings in the weeks after launch.</li>
+</ul>
+<h3 id="insurance-claims-including-smart">Insurance claims, including SMART</h3>
+<p>Claims are where a hospital’s money is, and this is where the biggest workflow gains were.</p>
+<p><strong>Before:</strong></p>
+<ul>
+<li>Four separate claim panels were stacked on one page, with about three screens of scrolling before the bill lines and five different progress models to understand.</li>
+<li>Cashiers saw raw system codes and status jargon.</li>
+<li>One route could ask a patient for a second fingerprint after a page reload.</li>
+<li>A claim could leave with no diagnosis on it.</li>
+<li>Cashiers couldn’t see why a claim was stuck without leaving the page.</li>
+</ul>
+<p><strong>After:</strong></p>
+<ul>
+<li>One claim panel, with a tab per insurer route. It opens on the route already in progress, and each tab shows its status.</li>
+<li>Each route is a guided step-by-step flow showing one stage at a time with one main action. Pre-flight checks run automatically, and consent is read from the server, so a reload never asks the patient again.</li>
+<li>What gets sent to each insurer is shown up front, ready to check and copy.</li>
+<li>An insurance-claims queue shows every open claim and what it’s waiting for.</li>
+<li>Claims that can go straight through are never held back.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Claim panels on the cashier page</td><td>4 stacked panels, ~3 screens of scrolling</td><td>1 panel, a tab per route</td><td><strong>4 → 1</strong></td></tr><tr><td>Progress models to learn</td><td>5</td><td>1</td><td><strong>5 → 1</strong></td></tr><tr><td>UX critique score: claim page</td><td>23 / 40</td><td>redesigned</td><td><strong>Rebuilt from the critique</strong></td></tr><tr><td>UX critique score: two insurer cards</td><td>16 / 40 and 19 / 40</td><td>guided step-by-step flows</td><td><strong>Rebuilt from the critique</strong></td></tr><tr><td>Patient consent after a reload</td><td>could ask for a second fingerprint</td><td>read from the server</td><td><strong>0 repeat fingerprints</strong></td></tr><tr><td>Coding confirmation for one visit</td><td>up to 12 rows and 4 Confirm buttons</td><td>one action, then “Next claim”</td><td><strong>4 confirms → 1</strong></td></tr></tbody></table>
+<h3 id="clinical-coding">Clinical coding</h3>
+<p>The hospital was moving to a newer international disease-classification standard, and claims were going out with codes nobody had checked.</p>
+<p>I designed and shipped a claim-coding workflow in six stages:</p>
+<ul>
+<li>a coder confirms every claim’s codes before it goes out;</li>
+<li>the coder can query the doctor inside the system;</li>
+<li>diagnoses on closed visits can be amended;</li>
+<li>suggested coding rules only take effect after a person approves them;</li>
+<li>a coding queue with progress tracking.</li>
+</ul>
+<p>It’s designed so the common cases take a single click, and coding is only required when the insurer uses a different version of the standard from the one recorded.</p>
+<h3 id="government-tax-invoicing">Government tax invoicing</h3>
+<ul>
+<li>Each branch can now choose how its invoices are signed, including through signing devices on site.</li>
+<li>A government-compliant tax invoice can be sent and printed for any bill at any point in its life. Before, that was only possible at the end of a finalised, fully paid cash bill.</li>
+<li>Printing no longer waits on the tax authority’s response.</li>
+<li>The list behind it went from 2.4–5 s to 80–230 ms (<strong>10x+ faster</strong>), and from 10.9 s to 257 ms for 100 rows (<strong>42x faster</strong>).</li>
+<li>Failures are queued, retried within a time budget, and reported with enough context to fix them.</li>
+</ul>
+<h3 id="cashier-and-billing">Cashier and billing</h3>
+<ul>
+<li><strong>Cashier workspace.</strong> One place for patients waiting to pay, pending refunds, pay-later approvals and insurance claims. Refunds and approvals are decided from the patient’s own page, and a cash visit with several bills settles in one click.</li>
+<li><strong>Printing.</strong> Before, a visit had no way to print its bill. Now one print card covers the bill and every receipt, with “Collect all” and every receipt on one sheet.</li>
+<li><strong>Billing list.</strong> The visits table went from 11 columns to a focused set with a single “To pay” column. Keyboard focus lands once per row instead of twice (<strong>2x fewer keystrokes</strong>).</li>
+<li><strong>Inpatient bills.</strong> Before, inpatient screens showed only ~10 category totals, so a large bill couldn’t be checked line by line, and the billing list only ever showed the first 20 bills, with no way to finalise. Now every line is grouped by section, with paging, search, finalising, and in-place edits that keep an audit trail.</li>
+<li><strong>Bed charges.</strong> Accommodation charges, rebates, gross and net payable, and miscellaneous lines, all reconciled against the hospital’s own invoices.</li>
+<li><strong>Insurance limits.</strong> Clinicians see the insurance cover limit, and how much is left, live as they order.</li>
+</ul>
+<h3 id="pharmacy-and-stock">Pharmacy and stock</h3>
+<p>These changes came straight out of the pharmacy team’s walk-through.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Stock adjustment, done many times a day</td><td>~30 s and 7 clicks per drug, 4 mouse/keyboard switches, two-step save</td><td>keyboard-only (scan or Enter), one “Save and apply”, reason remembered</td><td><strong>7 clicks → 0</strong>, 2 saves → 1</td></tr><tr><td>Buying and counting stock</td><td>~10 screens to buy, 5 to count</td><td>one stock page with tabs</td><td><strong>10x fewer screens</strong></td></tr><tr><td>Dispensing a row</td><td>9 Tab stops through 13 controls; first button below the fold</td><td>one Tab stop and Enter</td><td><strong>9x fewer keystrokes</strong></td></tr><tr><td>Dispense queue</td><td>open, click, issue, go back</td><td>side panel: Enter issues, Shift+Enter issues and opens the next</td><td><strong>One key per item</strong></td></tr><tr><td>Full shelf count</td><td>mouse-driven</td><td>keyboard: Enter saves and moves to the next uncounted item</td><td><strong>Hands stay on the keyboard</strong></td></tr><tr><td>Quantities</td><td>staff did the maths in their heads</td><td>the box accepts sums like “3 x 30”</td><td><strong>No mental arithmetic</strong></td></tr><tr><td>Over-the-counter sale</td><td>needed a registered patient, phone, name and allergy answer</td><td>works like a till; buyer details optional</td><td><strong>Walk-in sales in one step</strong></td></tr><tr><td>Restricted drugs</td><td>sale blocked</td><td>warning plus an audit record</td><td><strong>Compliant without stopping work</strong></td></tr><tr><td>UX critique score: dispense page</td><td>16 / 40</td><td>redesigned</td><td><strong>Rebuilt from the critique</strong></td></tr></tbody></table>
+<p>Doctors can now only order what the pharmacy can actually dispense, and expired stock is labelled as expired. I also added pharmacy reports with dashboards, detail pages and background exports.</p>
+<h3 id="laboratory-radiology-and-services">Laboratory, radiology and services</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Steps for one lab patient</td><td>3 pages, finding the patient again on each</td><td>one workspace per patient</td><td><strong>3x fewer pages</strong></td></tr><tr><td>Radiology and services</td><td>the same three-page pattern</td><td>one workspace per patient each</td><td><strong>3x fewer pages</strong></td></tr><tr><td>Lab workspace list</td><td>p50 2.08 s, six heavy queries</td><td>one query</td><td><strong>6 queries → 1</strong></td></tr><tr><td>Lab work-list</td><td>306–499 ms</td><td>52–54 ms</td><td><strong>6–9x faster</strong></td></tr><tr><td>Processing a sample</td><td>several steps, stock updated separately</td><td>one click, reagents deducted automatically</td><td><strong>One click</strong></td></tr><tr><td>New test requests</td><td>staff refreshed the screen</td><td>live push with a sound alert</td><td><strong>Instant</strong></td></tr></tbody></table>
+<p>Other lab work:</p>
+<ul>
+<li>keyboard result entry;</li>
+<li>verifiable printed reports;</li>
+<li>readable text results for the most-ordered tests;</li>
+<li>thermal sample labels;</li>
+<li>activity reports by hour, person and section, with Excel export.</li>
+</ul>
+<h3 id="registration-visits-queues-and-inpatient-care">Registration, visits, queues and inpatient care</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Registering a cash patient</td><td>4 tabs, required fields across 3, register button only on the last</td><td>one screen with a keyboard shortcut to finish</td><td><strong>4x fewer screens</strong></td></tr><tr><td>Self-request forms</td><td>5 separate forms</td><td>one quick-booking screen</td><td><strong>5x fewer forms</strong>; critique 14 / 40 → 25 / 40</td></tr><tr><td>Daily queues</td><td>every open visit ever, including one “waiting 2 weeks 6 days”</td><td>the last 24 hours</td><td><strong>Stale work cleared</strong></td></tr><tr><td>Discharge summary</td><td>17 boxes, most already answered by the chart</td><td>confirm what the chart knows, type the rest</td><td><strong>Most typing removed</strong></td></tr><tr><td>Editing a visit</td><td>Save below the fold; silent side effects</td><td>one-click payer type, searchable pickers, warnings instead of blocks</td><td><strong>Fewer errors and dead ends</strong></td></tr><tr><td>Visit lists</td><td>separate inpatient and outpatient pages</td><td>one table with search, filters, grouping and date ranges</td><td><strong>One way to find a visit</strong></td></tr></tbody></table>
+<p>On the clinical side:</p>
+<ul>
+<li>A consultation page in standard clinical-note order, with a pinned safety header: early-warning score with reasons, flagged vitals, allergies and BMI.</li>
+<li>Required fields marked clearly.</li>
+<li>Finishing a visit always needs a diagnosis, enforced on the server.</li>
+<li>An inpatient admission view that shows what needs doing now, so staff work without hunting.</li>
+<li>Drafts that survive reloads on long forms.</li>
+</ul>
+<hr>
+<h2 id="3-fleet-and-logistics-platform">3. Fleet and logistics platform</h2>
+<p>A web dashboard, a React Native driver app and a Django backend, with Temporal for long-running workflows.</p>
+<h3 id="performance-and-data">Performance and data</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What</th><th>Before</th><th>After</th><th>Impact</th></tr></thead><tbody><tr><td>Database writes per GPS point</td><td>written to two tables</td><td>one table</td><td><strong>~50% fewer writes</strong></td></tr><tr><td>Extra queries per telemetry frame</td><td>2 on the hot path</td><td>0</td><td><strong>100% removed</strong></td></tr><tr><td>Tracking history</td><td>deleted 24 hours after a trip</td><td>permanent, compressed archive, deleted from the database only after verification</td><td><strong>24 h → permanent</strong></td></tr><tr><td>Archive integrity</td><td>none</td><td>archive, purge, restore checked byte-for-byte</td><td><strong>Verified lossless</strong></td></tr><tr><td>Stored routes</td><td>every raw GPS point</td><td>simplified and compactly encoded</td><td><strong>Far smaller routes</strong></td></tr><tr><td>End-of-trip API</td><td>blocked on heavy route and scoring work</td><td>returns immediately; work runs in a durable background workflow</td><td><strong>Non-blocking</strong></td></tr><tr><td>Geo processing</td><td>pure Python</td><td>native, vectorised processing</td><td><strong>Native-speed geo maths</strong></td></tr><tr><td>Security scan in CI</td><td>once hung for 2.5+ hours</td><td>fails within 15 minutes; serious findings fail the build</td><td><strong>Can’t hang</strong></td></tr></tbody></table>
+<h3 id="what-i-built">What I built</h3>
+<ul>
+<li><strong>Multi-tenancy.</strong> Took a single-tenant app to multi-organisation SaaS, with isolation across REST, WebSockets, message queues, background workers and workflows, backed by 15 cross-tenant isolation tests.</li>
+<li><strong>Reporting and analytics.</strong> A full reporting suite with anomaly detection, forecasting, risk scoring, hotspots and data-health checks, plus scheduled email delivery that can’t send twice, even if the scheduler fires twice.</li>
+<li><strong>Trips.</strong> Planning, dispatch, live route-deviation checks, ad-hoc stops, arrival verification, return-to-base tracking, trip scoring and trip reports.</li>
+<li><strong>Custody tracking.</strong> Vehicles are followed after a trip until they reach an approved site.</li>
+<li><strong>Emergency SOS.</strong> The alert goes out first and photos follow, so evidence uploads never delay it.</li>
+<li><strong>Compliance.</strong> Licence-expiry and maintenance alerts.</li>
+<li><strong>Third parties.</strong> Third-party service providers, proven not to change fleet statistics: six reports checksummed byte-identical before and after.</li>
+<li><strong>Mobile.</strong> Automated EAS builds and over-the-air updates with compatibility checks, always-on telemetry, and an optimised media pipeline.</li>
+<li><strong>Quality.</strong> The backend test suite grew from 425 to 926 tests (<strong>2.2x</strong>), alongside 337 frontend tests. Live QA caught a bug unit tests missed (scheduled emails going out without their attachment).</li>
+<li><strong>Platform.</strong> Email, object storage, Sentry, auto-generated schema documentation with scheduled drift checks, and fixes for production map rendering.</li>
+</ul>
+<h3 id="security-hardening">Security hardening</h3>
+<p>Early in the project I hardened access control across the API and the real-time channels, moved secrets into a secrets manager, and added SSO with invite-only onboarding and back-channel logout.</p>
+<hr>
+<h2 id="4-retail-and-point-of-sale-system">4. Retail and point-of-sale system</h2>
+<ul>
+<li><strong>Payments.</strong> Completed payments weren’t activating subscriptions, and each one had to be cleared by hand. I traced it to payment webhooks being routed to the wrong service, fixed the routing, added error reporting at every point where payment errors had been swallowed, and added health checks to the scheduler whose failure had stopped reconciliation. <strong>Manual clean-up → 0.</strong></li>
+<li><strong>Feature flags.</strong> Global switches, per-shop pilots and percentage rollouts, with no redeploy. CI keeps frontend and backend flag keys in sync.</li>
+<li><strong>Auth.</strong> Fixed false lockouts and incomplete logouts by properly isolating sessions.</li>
+<li><strong>Audit logging.</strong> Written asynchronously so requests never slow down, with presence tracking and role-scoped access.</li>
+<li><strong>Also:</strong> multi-location support, a subscription refactor, client version checks so users pick up new deploys, and a lightweight local dev stack.</li>
+</ul>
+<hr>
+<h2 id="5-identity-and-security">5. Identity and security</h2>
+<ul>
+<li><strong>Single sign-on.</strong> OpenID Connect against a central identity provider, with one active session per user. Moving to another computer asks before taking over, and taking over needs the password. Sign-out ends every session, and is done server-side.</li>
+<li><strong>Session as a state machine.</strong> I modelled the browser session in XState as the only thing allowed to sign a user out. That removed a whole class of bugs: sign-in redirect loops, tabs signing each other out, blank start-up screens and sign-out races.</li>
+<li><strong>Security audit.</strong> I fixed every high-severity finding of a login security audit, and resolved a production lock-out incident the same day.</li>
+<li><strong>Hardening.</strong> SSRF protection on user-configured integrations, least-privilege containers, restricted outbound network access, and CI guards on what can reach a deployment.</li>
+<li><strong>Data protection.</strong> Personal and health data handled in line with the Kenya Data Protection Act, 2019.</li>
+</ul>
+<hr>
+<h2 id="6-observability-documentation-and-ways-of-working">6. Observability, documentation and ways of working</h2>
+<ul>
+<li><strong>Observability.</strong> Sentry across web, mobile, API, background workers and real-time servers: errors, tracing on every page view, profiling, session replay, release tracking with source maps, and tagged, grouped integration failures. Dev builds are kept out of the production project, so the signal stays clean.</li>
+<li><strong>Release engineering.</strong> Calendar-versioned builds, a release page showing the running version, images tagged for GitOps automation, and a moving “latest” release.</li>
+<li><strong>User documentation.</strong> A role-based help centre (Astro Starlight) with per-audience search, with restricted pages kept out of the index. Signing in is handed over from the main app, and help sessions end when the app session ends. I wrote guides for each role.</li>
+<li><strong>Developer documentation.</strong> A docs site, Bruno API collections, architecture decision records, a domain glossary, and written plans before large changes.</li>
+<li><strong>Marketing site.</strong> Built with Astro, using Markdown as the CMS.</li>
+<li><strong>Design system.</strong> A migration to Tailwind v4 with a single source of design tokens, React Aria for accessible inputs, tenant-wide date and time formats, and Kenyan phone-number validation.</li>
+<li><strong>AI-assisted engineering.</strong> Agent skills, guardrails and project conventions that speed up delivery while keeping review and testing in place.</li>
+<li><strong>Working style.</strong> Small, reviewable changes, each with a written summary and measurements. Big features ship as staged series. Blockers are raised the same day, and I send a weekly written progress report.</li>
+</ul>
+<hr>
+<h2 id="stack">Stack</h2>
+<p><strong>Backend:</strong> Python, Django, Django REST Framework, PostgreSQL, Celery, Redis, Django Channels, Server-Sent Events, Temporal, drf-spectacular
+<strong>Frontend:</strong> TypeScript, React, Vite (Rolldown), TanStack Query and Table, XState, Zustand, Redux Toolkit, Zod, nuqs, React Aria, Radix / shadcn/ui, Tailwind CSS v4, Recharts, MapLibre GL
+<strong>Mobile:</strong> React Native, Expo, EAS
+<strong>Data and geo:</strong> Parquet, S3, H3, geospatial processing
+<strong>Infrastructure:</strong> Docker, Kubernetes, Flux (GitOps), Traefik, OpenID Connect, secrets management
+<strong>Quality and operations:</strong> pytest, Vitest, Playwright, GitHub Actions, Sentry, Trivy, Ruff, Bruno
+<strong>Docs and sites:</strong> Astro, Starlight</p> </div> </article>  </section>  </main> <footer class="max-w-[40rem] mx-auto px-4 pt-24"> <p class="text-center text-muted-foreground text-sm">
+&copy; 2026 Jeff Njoroge. Powered by <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a>.
+</p> </footer> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).only=e;window.dispatchEvent(new Event("astro:only"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="Zb0ShC" component-url="/_astro/SwitchTheme.DdJi1lbf.js" component-export="default" renderer-url="/_astro/client.BmHSPAwW.js" props="{}" ssr client="only" opts="{&quot;name&quot;:&quot;SwitchTheme&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> </body></html>
